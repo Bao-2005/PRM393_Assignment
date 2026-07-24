@@ -18,7 +18,7 @@ class QuizHistoryScreen extends StatelessWidget {
       {'title': 'Sự kiện Bạch Đằng 938', 'score': '10/10', 'date': '20/07/2026', 'duration': '2 phút 45 giây'},
       {'title': 'Khởi nghĩa Hai Bà Trưng', 'score': '8/10', 'date': '18/07/2026', 'duration': '4 phút 10 giây'},
     ];
-
+//test kodus
     return Scaffold(
       appBar: AppBar(
         title: const Text('Lịch sử trắc nghiệm'),
